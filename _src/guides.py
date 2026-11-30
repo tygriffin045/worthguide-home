@@ -277,3 +277,89 @@ GUIDES={
    ('What does Eco-Drive mean?','The listing describes the Citizen as Eco-Drive, so no battery swaps.'),
   ]}],
 }
+
+# Weekly batch 2026-11-30 (tool, yard, bag, groom)
+GUIDES['tool'].append({
+  'slug':'best-tools-to-add-after-the-basics',
+  'title':'Best Tools to Add After the Basics',
+  'desc':'Three tools from the ToolWorth Top 10 for when a project calls for more: a one-handed bar clamp, a wet/dry shop vacuum and a cordless electric screwdriver kit.',
+  'date':'2026-11-30',
+  'intro':'Once the starter toolkit is in the drawer, jobs start to ask for more. These three come from the ToolWorth Top 10 and each solves a specific problem: holding work, cleaning up and driving small screws.',
+  'picks':[
+   ('B001JT87RY','Best for holding work','A clamp you can set with one hand. The listing describes a medium-duty, one-handed 6-inch bar clamp.',['One-handed operation','6-inch, medium-duty, per the listing'],['One size; larger jobs may need longer clamps'],'Glue-ups, repairs and any job where you need a free hand.'),
+   ('B07QXWG93C','Best for cleanup','Cleans up after the job, wet or dry. The listing describes a 2.5 gallon wet/dry shop vacuum.',['Wet and dry pickup','2.5 gallon size, per the listing'],['Compact capacity; big jobs may fill it quickly'],'Workshop, garage and renovation mess.'),
+   ('B0BLMQ8BXB','Best for small screws','A small powered driver for furniture and fixtures. The listing describes a 25-piece cordless electric screwdriver kit.',['Cordless','25 pieces, per the listing'],['Small driver, not a replacement for a drill'],'Furniture assembly and small fixtures.'),
+  ],
+  'criteria':[
+   ('Buy for the job in front of you','A clamp, a shop vac and a small driver each solve one clear problem. Add them when a project needs them.'),
+   ('Powered or manual','The HOTO is a cordless electric screwdriver kit. A manual screwdriver is still handy for quick fixes.'),
+   ('Start with the basics','Our starter toolkit guide covers the drill, bits, hammer and hex keys most first homes need.'),
+  ],
+  'faqs':[
+   ('Does a shop vac replace a household vacuum?','It is built for wet and dry jobs like workshop mess; the listing describes a 2.5 gallon wet/dry shop vacuum.'),
+   ('Is the HOTO a drill?','No. It is described as a cordless electric screwdriver kit, meant for small driving jobs.'),
+  ]})
+GUIDES['yard'].append({
+  'slug':'best-lawn-care-tools',
+  'title':'Best Lawn Care Tools',
+  'desc':'Four lawn tools from the YardWorth Top 10: a cordless mower, a self-propelled cordless mower, a cordless trimmer and edger, and a broadcast spreader.',
+  'date':'2026-11-30',
+  'intro':'Hand tools handle the garden, but the lawn needs bigger gear. These four come from the YardWorth Top 10 and cover mowing, trimming and spreading.',
+  'picks':[
+   ('B0BLT8L937','Best cordless mower','The cordless mower that ends the gas can. The listing describes a 21-inch EGO POWER+ cordless electric mower with battery and charger.',['21-inch cordless electric','Battery and charger included, per the listing'],['Self-propelled is not listed in the title'],'Lawns where you want to skip gas.'),
+   ('B0CLSDLM57','Best self-propelled value','Self-propelled and cordless for less. The listing describes a Greenworks 40V 21-inch self-propelled mower with a 5.0 Ah battery and charger.',['Self-propelled, per the listing','5.0 Ah battery and charger, per the listing'],['Check the listing for details on cut width and runtime'],'Anyone who wants a cordless self-propelled mower on a budget.'),
+   ('B018S68U40','Best for edges','Trims and edges with one tool. The listing describes a WORX 20V 12-inch 2-in-1 cordless string trimmer and electric lawn edger.',['2-in-1 trimmer and edger','12-inch, cordless, per the listing'],['A smaller, lighter tool, not a heavy-duty brush cutter'],'Tidying edges and trimming around beds.'),
+   ('B002YPS1KK','Best for feeding the lawn','Even coverage for small and mid-size lawns. It is the Scotts Turf Builder EdgeGuard Mini broadcast spreader.',['Mini broadcast spreader','Aimed at small and mid-size lawns'],['Not meant for very large lawns'],'Spreading lawn products evenly.'),
+  ],
+  'criteria':[
+   ('Self-propelled or push','The Greenworks is self-propelled; the EGO listing does not say so. Pick by lawn size and how much you want to push.'),
+   ('One battery system','Both mowers and the trimmer are cordless. Check each listing for the battery that comes with it.'),
+   ('Hand tools first','Our garden hand tools guide covers pruners, loppers, a trowel and more.'),
+  ],
+  'faqs':[
+   ('Do the mowers come with a battery?','Both listings mention a battery and charger; check the listing for what is included.'),
+   ('Is the WORX a trimmer or an edger?','Both. The listing calls it a 2-in-1 string trimmer and lawn edger.'),
+  ]})
+GUIDES['bag'].append({
+  'slug':'best-everyday-backpacks-and-duffels',
+  'title':'Best Everyday Backpacks and Duffels',
+  'desc':'Four bags from the BagWorth Top 10: a simple JanSport backpack, a SwissGear laptop backpack, a Fjällräven Kånken daypack and a Patagonia 40L duffel.',
+  'date':'2026-11-30',
+  'intro':'Not every trip needs a suitcase. These four come from the BagWorth Top 10 and cover school, work, daily carry and the gym or a weekend away.',
+  'picks':[
+   ('B0007QCQGI','Best simple backpack','The simple backpack everyone has owned. The listing describes one main compartment and a front utility pocket with a built-in organizer.',['One main compartment, per the listing','Front pocket with organizer, per the listing'],['Basic design'],'School and everyday carry.'),
+   ('B006HFJA12','Best for laptops','A laptop backpack that lays flat at security. The listing describes a TSA-friendly lay-flat design, fits most 17-inch laptops, with RFID protection and a tablet pocket.',['TSA-friendly lay-flat design, per the listing','Fits most 17-inch laptops, per the listing','31L, per the listing'],['Larger than a slim daypack'],'Commuters and travelers with a laptop.'),
+   ('B002P3XFJ8','Best classic daypack','The classic boxy daypack. The listing describes durable Vinylon fabric and a water-resistant, classic design.',['Vinylon fabric, per the listing','Water-resistant, per the listing'],['Check the listing for size and pockets'],'School, travel and daily use.'),
+   ('B0CV5R46SM','Best duffel','A tough duffel for the gym or the weekend. The listing describes the Patagonia Black Hole Duffel Bag 40L.',['40L size, per the listing'],['A duffel, not a backpack'],'Gym trips and weekends away.'),
+  ],
+  'criteria':[
+   ('Backpack or duffel','A backpack keeps your hands free. A duffel like the Patagonia suits the gym or a weekend bag.'),
+   ('Laptop carry','The SwissGear lists a lay-flat design and fits most 17-inch laptops. Check your laptop size against the listing.'),
+   ('Need luggage instead','Our carry-on luggage guide covers spinners from Travelpro, Samsonite and more.'),
+  ],
+  'faqs':[
+   ('Which fits a laptop?','The SwissGear 1900 lists fit for most 17-inch laptops. Check the other listings for laptop details.'),
+   ('Is the Kånken water-resistant?','The listing describes it as water-resistant.'),
+  ]})
+GUIDES['groom'].append({
+  'slug':'best-shaving-essentials',
+  'title':'Best Shaving Essentials',
+  'desc':'Five shaving picks from the GroomWorth Top 10: a Braun foil shaver, a Merkur safety razor, Gillette Sensor3 disposables, Harry’s blades and Proraso shaving cream.',
+  'date':'2026-11-30',
+  'intro':'Electric, safety razor or cartridge? These picks come from the GroomWorth Top 10 and cover each way to shave, plus a shaving cream.',
+  'picks':[
+   ('B0FYRVMDXR','Best electric','A foil shaver for a close daily shave. The listing describes a wet and dry foil razor with a 4-in-1 SmartCare Clean & Charge Center, a precision trimmer attachment and a travel case.',['Wet and dry, per the listing','Clean and charge center, per the listing','Precision trimmer attachment, per the listing'],['Electric shavers cost more up front than razors'],'Daily shavers who want an electric.'),
+   ('B002A8JO1Q','Best safety razor','A safety razor that makes blades cheap. The listing describes a Merkur Mk34c double edge razor with a heavy duty short handle.',['Double edge','Heavy duty short handle, per the listing'],['Takes some practice; blades sold separately'],'Anyone who wants to move away from cartridges.'),
+   ('B0001LQGPG','Best disposable','Disposables that do the job. The listing describes a 4-pack of Gillette Sensor3 Sensitive disposable razors.',['4 razors, per the listing','Sensitive'],['Disposable'],'A simple, no-fuss shave.'),
+   ('B09SGK9FWZ','Best cartridge blades','Cartridge blades for less. The listing describes a 10-count pack of Harry’s Original razor blades.',['10 count, per the listing'],['Blades only; you need a compatible Harry’s handle'],'People who already use a Harry’s razor.'),
+   ('B00837ZOI0','Best shave cream','A classic Italian shave cream. It is Proraso Refreshing Shaving Cream.',['Refreshing, per the listing'],['Cream only'],'Anyone who wants a classic lather.'),
+  ],
+  'criteria':[
+   ('Electric, safety or cartridge','The Braun is electric, the Merkur is a double edge safety razor, and Gillette and Harry’s are cartridge or disposable options.'),
+   ('Match blades to the handle','Harry’s blades are blades only, so you need a compatible handle.'),
+   ('Trimming too','Our home haircuts and beard trims guide covers clippers and trimmers.'),
+  ],
+  'faqs':[
+   ('Is the Merkur a safety razor?','Yes, the listing describes it as a double edge razor.'),
+   ('Does the shave cream work with any razor?','The listing does not say otherwise; check it for details.'),
+  ]})
