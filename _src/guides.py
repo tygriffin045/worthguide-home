@@ -363,3 +363,85 @@ GUIDES['groom'].append({
    ('Is the Merkur a safety razor?','Yes, the listing describes it as a double edge razor.'),
    ('Does the shave cream work with any razor?','The listing does not say otherwise; check it for details.'),
   ]})
+
+GUIDES['fit'].append({
+ 'slug':'best-lifting-and-recovery-extras','title':'Best Lifting and Recovery Extras for Home Workouts',
+ 'desc':'Five FitWorth Top 10 picks that round out a home workout: hand weights, a kettlebell, wrist straps, workout gloves and a yoga ball.',
+ 'date':'2026-12-07',
+ 'intro':'Already have a mat or a rope? These five come from the FitWorth Top 10 and cover the extras: light weights, a bell for swings, and grip help for heavier pulls.',
+ 'picks':[
+  ('B01LR5RG08','Best light weights','Neoprene hand weights for toning and warmups. They are tagged both the value pick and one of the most bought in the FitWorth Top 10.',['Light weights for toning and warmups','Neoprene hand weights'],['Light weights only; not for heavy lifting'],'Beginners and anyone who warms up with light weights.'),
+  ('B0731DFTR2','Best kettlebell','A cast iron bell for swings and squats. The listing mentions a textured wide handle.',['Cast iron','Textured wide handle, per the listing'],['One fixed weight per bell'],'Anyone who wants a simple bell for swings and squats.'),
+  ('B07BB3VQ42','Best grip help','Wrist straps that help you hold the bar longer on heavy pulls. The listing describes padded neoprene with 18" cotton straps.',['Padded neoprene, per the listing','Helps hold the bar longer on heavy pulls'],['Only useful for pulling exercises'],'Lifters whose grip gives out before their back does.'),
+  ('B07KQP1X5T','Best gloves','Workout gloves for grip and palm protection when lifting. The listing describes a breathable, snug fit.',['Grip and palm protection','Breathable and snug fit, per the listing'],['Some lifters prefer bare hands for feel'],'Anyone whose palms take a beating from lifting.'),
+  ('B07DK9QZV9','Best for core and stretching','A yoga ball with a pump included, for core work, stretching, or even a desk chair.',['Pump included','Core work, stretching or a desk chair'],['Needs inflating and floor space'],'Core work and stretching at home.'),
+ ],
+ 'criteria':[
+  ('Match the gear to your workout','Hand weights and a yoga ball suit light work and stretching; a kettlebell and wrist straps fit strength training.'),
+  ('Start small','Most of these are inexpensive add-ons, so pick the one that fixes your biggest annoyance first.'),
+  ('Bigger gear is in the Top 10 too','The BowFlex SelectTech dumbbells and the Concept2 RowErg are in the FitWorth Top 10 if you want one larger piece.'),
+ ],
+ 'faqs':[
+  ('Do I need both straps and gloves?','Not necessarily. Straps help you hold the bar on heavy pulls; gloves protect your palms. Choose by which problem you have.'),
+  ('Kettlebell or hand weights?','Hand weights suit toning and warmups; a kettlebell suits swings and squats.'),
+ ]})
+GUIDES['bath'].append({
+ 'slug':'best-bathroom-upgrades-for-convenience-and-safety','title':'Best Bathroom Upgrades for Convenience and Safety',
+ 'desc':'Four BathWorth Top 10 picks for a more convenient, safer bathroom: a digital scale, a touchless soap pump, a quiet step can and a grab bar.',
+ 'date':'2026-12-07',
+ 'intro':'Towels are covered elsewhere. These four BathWorth Top 10 picks are the small upgrades that make a bathroom easier and safer to use.',
+ 'picks':[
+  ('B01HI1W1V4','Best simple scale','A simple scale that reads fast. The listing describes 6mm tempered glass and a 400 lb capacity.',['Reads fast','6mm tempered glass, per the listing','400 lb capacity, per the listing'],['Does one job only'],'Anyone who wants a no-fuss bathroom scale.'),
+  ('B0CVNGWWX6','Best touch-free soap','Touch-free soap at the sink. The listing describes a motion sensor, variable dispense, rechargeable battery and a no-drip spout.',['Touchless motion sensor, per the listing','Rechargeable, per the listing','No-drip spout, per the listing'],['Needs recharging'],'Kitchens and bathrooms where you want soap without touching a pump.'),
+  ('B01N28QIJM','Best small trash can','A small step can that closes quietly. The listing describes a 10L size, slim profile and silent-close lid.',['Closes quietly, per the listing','10L / 2.6 gallon, per the listing','Slim profile, per the listing'],['Small capacity'],'Small bathrooms.'),
+  ('B001EHVERG','Best safety add','A grab bar for the tub or shower. The listing describes an 18 inch stainless steel bar with a slip resistant finish.',['18 inch stainless steel, per the listing','Slip resistant finish, per the listing'],['Needs proper mounting'],'Anyone who wants extra support getting in and out of the tub or shower.'),
+ ],
+ 'criteria':[
+  ('Safety first','A grab bar is the one item here that is about safety rather than convenience.'),
+  ('Size to your space','The step can is compact; check your floor space before buying.'),
+  ('Towels and basics are covered too','See the BathWorth Top 10 for towels, rugs, liners and shower heads.'),
+ ],
+ 'faqs':[
+  ('Which upgrade matters most?','If anyone in the house needs support in the shower, the grab bar. Otherwise pick the one that solves your daily annoyance.'),
+  ('Is the soap pump just for bathrooms?','The listing says it is for kitchen and bathroom.'),
+ ]})
+GUIDES['travel'].append({
+ 'slug':'best-earplugs-and-packing-helpers-for-travel','title':'Best Earplugs and Packing Helpers for Travel',
+ 'desc':'Four TravelWorth Top 10 picks for sleeping and packing on the road: reusable earplugs, foam earplugs, a hanging toiletry bag and a luggage scale.',
+ 'date':'2026-12-07',
+ 'intro':'Headphones and adapters get the attention. These four TravelWorth Top 10 picks cover sleep and packing instead.',
+ 'picks':[
+  ('B0D3V61JC8','Best reusable earplugs','Reusable plugs for sleeping on the road. The listing calls them ultra-comfy reusable hearing protection for sleep.',['Reusable','Ultra-comfy, per the listing'],['Likely costs more than foam plugs'],'Light sleepers in hotels.'),
+  ('B0051U7W32','Best cheap earplugs','Cheap foam plugs that work. The listing describes a 50 pair pack with a 33dB NRR, made in USA.',['50 pairs, per the listing','33dB NRR, per the listing'],['Foam plugs are single-use style'],'Anyone who wants a big, low-cost pack.'),
+  ('B07SL2RKJK','Best toiletry bag','Hang it up and find everything. The listing describes a water-resistant bag with a hanging hook.',['Hanging hook, per the listing','Water-resistant, per the listing'],['Medium size only in this listing'],'Hotel bathrooms with little counter space.'),
+  ('B07QFTGGYF','Best luggage scale','Weigh the bag before the airline does. The listing describes a 110 lb capacity, backlit LCD and battery included.',['110 lb capacity, per the listing','Backlit LCD, per the listing','Battery included, per the listing'],['Only useful if you check or weigh bags'],'Anyone packing close to the airline weight limit.'),
+ ],
+ 'criteria':[
+  ('Sleep first','The Loop is the reusable option; the Mack\u2019s pack is the budget one.'),
+  ('Pack smart','A hanging toiletry bag and a luggage scale save time and trouble at the airport.'),
+  ('More in the Top 10','Headphones, AirTags, a power bank and a plug adapter are in the TravelWorth Top 10 too.'),
+ ],
+ 'faqs':[
+  ('Reusable or foam earplugs?','Reusable plugs suit frequent travelers; foam plugs are the low-cost choice in a large pack.'),
+  ('Do I need a luggage scale?','It helps if you pack close to the airline limit.'),
+ ]})
+GUIDES['watch'].append({
+ 'slug':'best-casio-g-shock-and-garmin-watches','title':'Best Casio, G-Shock and Garmin Watches',
+ 'desc':'Four WatchWorth Top 10 picks: two Casio digitals, the slim G-Shock GA-2100 and the Garmin Forerunner 265 running smartwatch.',
+ 'date':'2026-12-07',
+ 'intro':'Digital and sport watches from the WatchWorth Top 10, from a Casio with a 10-year battery to a Garmin running smartwatch.',
+ 'picks':[
+  ('B0094B79CI','Best cheap digital','A digital with multiple alarms for little money. The listing mentions 100M water resistance, a 100 second stopwatch, a countdown timer, world time, LED light and a 10 year battery.',['Multiple alarms','100M water resistance, per the listing','10 year battery, per the listing'],['Basic digital styling'],'Anyone who wants a cheap, simple digital.'),
+  ('B08VNR3NRW','Best simple backlit digital','A simple digital with a backlight. The listing mentions a 10 year battery, 5 alarms and a 1/100 second stopwatch.',['LED backlight','10 year battery, per the listing','5 alarms, per the listing'],['Basic digital styling'],'Anyone who wants a no-fuss watch with a light.'),
+  ('B07WJFS6LH','Best slim G-Shock','The slim G-Shock, our pick in the WatchWorth Top 10.',['Slim G-Shock','Our pick in the Top 10'],['The listing gives few specs, so check details before buying'],'Anyone who wants a G-Shock that is not bulky.'),
+  ('B0BS1T9J4Y','Best running smartwatch','A running smartwatch that does the job. The listing describes the Garmin Forerunner 265, 46mm.',['Running smartwatch','46mm, per the listing'],['Smartwatch rather than a plain watch'],'Runners.'),
+ ],
+ 'criteria':[
+  ('Simple or smart','The Casios are simple digitals; the Garmin is a running smartwatch.'),
+  ('Check details on Amazon','Specs vary by version, so confirm the one you want on the listing.'),
+  ('More in the Top 10','See the WatchWorth Top 10 for the rest of the picks.'),
+ ],
+ 'faqs':[
+  ('Which Casio should I get?','Both are simple digitals; the AE1200WH adds a world map and countdown timer, per its listing, and the AE1500WH has a backlight and 5 alarms.'),
+  ('Is the G-Shock a smartwatch?','The listing does not say so; check the details on Amazon.'),
+ ]})
