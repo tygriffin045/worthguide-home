@@ -445,3 +445,42 @@ GUIDES['watch'].append({
   ('Which Casio should I get?','Both are simple digitals; the AE1200WH adds a world map and countdown timer, per its listing, and the AE1500WH has a backlight and 5 alarms.'),
   ('Is the G-Shock a smartwatch?','The listing does not say so; check the details on Amazon.'),
  ]})
+
+GUIDES['kitchen'].append({
+ 'slug':'best-countertop-appliances-and-food-storage','title':'Best Countertop Appliances and Food Storage',
+ 'desc':'Three KitchenWorth Top 10 picks for cooking and storing food: the Instant Pot Duo 6 Qt pressure cooker, the KitchenAid Artisan 5-Qt stand mixer and Rubbermaid Brilliance food storage containers.',
+ 'date':'2026-12-21',
+ 'intro':'Once the basics are covered, a pressure cooker, a stand mixer or better storage can change how you cook and pack leftovers. These three come from the KitchenWorth Top 10.',
+ 'picks':[
+  ('B00FLYWNYQ','Best countertop cooker','The cooker people already have. Useful, not magical. The listing describes the Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker in stainless steel.',['6 Qt, 7-in-1, per the listing','Stainless steel, per the listing'],['Takes counter space'],'Home cooks who want one electric pressure cooker.'),
+  ('B00005UP2P','Best for bakers','Buy it if you bake. Skip it if you do not. The listing describes the KitchenAid Artisan 5-Qt Tilt Head Stand Mixer, KSM150PS, in Empire Red.',['5-Qt tilt head, per the listing','Our pick in the KitchenWorth Top 10'],['Only worth it if you bake'],'Bakers who mix dough and batter often.'),
+  ('B079M8FPTW','Best food storage','Clear, stackable containers with lids that seal. The listing describes Rubbermaid Brilliance Tritan plastic containers with airtight lids, ideal for lunch, meal prep and leftovers, in a set of 5 (3.2 cup).',['Airtight lids, per the listing','Set of 5, 3.2 cup each, per the listing','BPA free, per the listing'],['One size per set'],'Meal prep and leftovers.'),
+ ],
+ 'criteria':[
+  ('Buy for what you cook','The Instant Pot suits one-pot cooking; the stand mixer is for baking. If you do neither, storage is the pick you will use every week.'),
+  ('Size','The Instant Pot is 6 Qt and the KitchenAid is 5 Qt, per their listings. The Rubbermaid set is five 3.2 cup containers.'),
+  ('Already have the basics?','If not, start with our Kitchen Basics Worth Buying First guide.'),
+ ],
+ 'faqs':[
+  ('Do I need a stand mixer?','Only if you bake. Our Top 10 note says buy it if you bake and skip it if you do not.'),
+  ('Are the containers good for meal prep?','The listing says the Rubbermaid Brilliance containers have airtight lids and are ideal for lunch, meal prep and leftovers.'),
+ ]})
+GUIDES['clean'].append({
+ 'slug':'best-robot-vacuum-and-air-purifier','title':'Best Robot Vacuum and Air Purifier',
+ 'desc':'Two hands-off CleanWorth Top 10 picks, the iRobot Roomba 115X Combo robot vacuum and mop and the Levoit air purifier for the bedroom, plus the Shark Navigator upright for whole-house cleaning.',
+ 'date':'2026-12-21',
+ 'intro':'Some cleaning can run without you. These picks from the CleanWorth Top 10 cover a robot that vacuums and mops, a quiet purifier for the bedroom, and the corded upright for a full clean.',
+ 'picks':[
+  ('B0H34W2MS8','Best robot vacuum and mop','A robot that vacuums, mops, and empties itself. The listing describes the iRobot Roomba 115X Combo with an AutoEmpty Dock, 15,000Pa suction, self-emptying for 90 days, LiDAR navigation and multiple cleaning modes, and says it avoids mopping carpet.',['Vacuums and mops','AutoEmpty Dock, self-empties for 90 days, per the listing','LiDAR navigation, per the listing','Avoids mopping carpet, per the listing'],['Most bought, not our overall pick'],'Homes that want daily floor cleaning without lifting a vacuum.'),
+  ('B07VVK39F7','Best air purifier','A quiet purifier for the bedroom. The listing describes the Levoit Air Purifier for Home for pet hair and allergens in the bedroom.',['Quiet, per the listing','Listed for pet hair and allergens, per the listing','Our pick in the CleanWorth Top 10'],['Cleans air, not floors'],'Bedrooms, especially in homes with pets.'),
+  ('B004Q4DRJW','Best upright for a full clean','The upright most homes end up with. It lifts away for stairs, and the listing mentions HEPA.',['Lifts away for stairs','HEPA, per the listing','Our pick and most bought in the Top 10'],['Corded, and you push it yourself'],'Whole-house cleaning in one go.'),
+ ],
+ 'criteria':[
+  ('Robot or upright','A robot handles daily upkeep on its own; an upright like the Shark Navigator is for cleaning the whole house at once, and it lifts away for stairs.'),
+  ('Mopping','The Roomba 115X Combo is listed as a robot vacuum and mop that avoids mopping carpet. If you only need vacuuming, a cordless stick from our cordless vacuum guide may be enough.'),
+  ('Air','A purifier does a different job from a vacuum. The Levoit is listed as a quiet purifier for pet hair and allergens in the bedroom.'),
+ ],
+ 'faqs':[
+  ('Does the robot mop carpets?','The listing says it avoids mopping carpet.'),
+  ('Can a robot replace an upright?','A robot helps with daily upkeep. For a full clean, the Shark Navigator upright lifts away for stairs.'),
+ ]})
